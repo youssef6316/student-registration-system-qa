@@ -15,7 +15,7 @@ A comprehensive, end-to-end **Software Testing & Quality Assurance** project con
 │   ├── reference/                                  # Course specification & reference assets
 │   │   ├── SW-Testing Project.pdf
 │   │   └── ASU.jpg
-│   └── deliverables/                               # All 7 completed deliverables + final reports slot
+│   └── deliverables/                               # All 8 project deliverables
 │       ├── 01-test-plan/
 │       │   └── P1_Test_Plan.pdf
 │       ├── 02-black-box-test-design/
@@ -33,7 +33,7 @@ A comprehensive, end-to-end **Software Testing & Quality Assurance** project con
 │       │   └── Screenshots/                        # IDE, JUnit, E2E, and JaCoCo coverage screenshots
 │       ├── 07-ai-assisted-testing/
 │       │   └── P7_AI_Assisted_Testing_and_Evaluation.pdf
-│       └── 08-project-reports/                     # Reserved for final project report & presentation
+│       └── 08-project-reports/                     # Final project report and presentation
 └── student-registration-system-java/               # System Under Test (SUT) + Maven JUnit 5 Test Suite
     ├── pom.xml                                     # Maven build (Java 17, JUnit 5.11.4, H2 2.2.224, JaCoCo 0.8.12)
     ├── README.md                                   # Original upstream SUT README
@@ -56,7 +56,7 @@ A comprehensive, end-to-end **Software Testing & Quality Assurance** project con
 | **5** | **Manual Testing & Execution** | Execution of all **86 test cases** across 3 sequential DB batches with **61 screenshot proofs** | [P5_Manual_Testing.pdf](./docs/deliverables/05-manual-testing/P5_Manual_Testing.pdf) · [Execution Runbook](./docs/deliverables/05-manual-testing/Manual_Testing_Execution_Runbook.md) · [Batches](./docs/deliverables/05-manual-testing/Manual%20Testing%20Batches/) |
 | **6** | **Automation Testing & Coverage** | JUnit 5 + Swing GUI automation, in-memory H2 (MySQL mode) test harness, JaCoCo coverage | [P6_Automation_Testing.pdf](./docs/deliverables/06-automation-testing/P6_Automation_Testing.pdf) · [Screenshots](./docs/deliverables/06-automation-testing/Screenshots/) · [Test Suite](./student-registration-system-java/src/test/java/) |
 | **7** | **AI-Assisted Testing & Evaluation** | Evaluation of AI-assisted test generation, defect discovery, and productivity impact | [P7_AI_Assisted_Testing_and_Evaluation.pdf](./docs/deliverables/07-ai-assisted-testing/P7_AI_Assisted_Testing_and_Evaluation.pdf) |
-| **8** | **Project Reports & Presentation** | Final consolidated project documentation and presentation deck *(upcoming)* | [08-project-reports](./docs/deliverables/08-project-reports/) |
+| **8** | **Project Reports & Presentation** | Final QA assessment and release recommendations | [Report](./docs/deliverables/08-project-reports/P8_Final_Project_Report.pdf) · [PowerPoint](./docs/deliverables/08-project-reports/presentation/P8_Student_Registration_QA.pptx) · [Slides PDF](./docs/deliverables/08-project-reports/presentation/P8_Student_Registration_QA.pdf) |
 
 ---
 
